@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite errors="0" failures="1" name="io.cucumber.core.plugin.JUnitFormatter" skipped="0" tests="1" time="0.245">
+    <testcase classname="Checking Login &amp; Logout Functionalities Of Swag Labs" name="EndtoEnd Testing Swag Labs Functionalities" time="0.073">
+        <failure message="The scenario has pending or undefined step(s)" type="java.lang.Exception"><![CDATA[Given User should open Chrome browser.......................................undefined
+When User should enter URL in the Browser...................................skipped
+When User should navigate Home Page.........................................skipped
+And User should enter the username in the textbox...........................skipped
+And User should enter the password in the textbox...........................skipped
+And User should Click on the login Pushbutton...............................skipped
+Then Message displayed Swag Labs Successfully...............................skipped
+Then Place hand over on Sauce Labs Backpack item and click..................skipped
+Then Click on Add to Cart Pushbutton........................................skipped
+Then Click on continue shopping Pushbutton..................................skipped
+And User should place handover on Sauce Labs Bike Light item................skipped
+And Click on Add to Cart Pushbutton.........................................skipped
+And Click on Checkout.......................................................skipped
+Then User Should Quit Swag Labs Application.................................skipped
+]]></failure>
+    </testcase>
+</testsuite>

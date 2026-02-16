@@ -1,0 +1,153 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "start_timestamp": "2026-02-13T07:13:48.375Z",
+        "line": 3,
+        "name": "EndtoEnd Testing Swag Labs Functionalities",
+        "description": "",
+        "id": "checking-login-\u0026-logout-functionalities-of-swag-labs;endtoend-testing-swag-labs-functionalities",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "undefined"
+            },
+            "line": 5,
+            "name": "User should open Chrome browser.",
+            "match": {},
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 6,
+            "name": "User should enter URL in the Browser.",
+            "match": {},
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 7,
+            "name": "User should navigate Home Page",
+            "match": {},
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 8,
+            "name": "User should enter the username in the textbox.",
+            "match": {},
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 9,
+            "name": "User should enter the password in the textbox.",
+            "match": {},
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 10,
+            "name": "User should Click on the login Pushbutton.",
+            "match": {},
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 11,
+            "name": "Message displayed Swag Labs Successfully",
+            "match": {},
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 12,
+            "name": "Place hand over on Sauce Labs Backpack item and click",
+            "match": {},
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 13,
+            "name": "Click on Add to Cart Pushbutton",
+            "match": {},
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 1293600,
+              "status": "skipped"
+            },
+            "line": 14,
+            "name": "Click on continue shopping Pushbutton",
+            "match": {},
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 1140700,
+              "status": "skipped"
+            },
+            "line": 15,
+            "name": "User should place handover on Sauce Labs Bike Light item",
+            "match": {},
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 988100,
+              "status": "skipped"
+            },
+            "line": 16,
+            "name": "Click on Add to Cart Pushbutton",
+            "match": {},
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 17,
+            "name": "Click on Checkout",
+            "match": {},
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 18,
+            "name": "User Should Quit Swag Labs Application",
+            "match": {},
+            "keyword": "Then "
+          }
+        ]
+      }
+    ],
+    "name": "Checking Login \u0026 Logout Functionalities Of Swag Labs",
+    "description": "",
+    "id": "checking-login-\u0026-logout-functionalities-of-swag-labs",
+    "keyword": "Feature",
+    "uri": "file:Features/EndtoEndTesting.feature",
+    "tags": []
+  }
+]
